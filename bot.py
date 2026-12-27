@@ -87,12 +87,11 @@ def main():
         if sym in held or sym in state.get("bought", []):
             continue
         qty = max(5, int(SIZE_USD / price))
-        limit = round(min(price + 0.005, 0.98), 3)
+        limit = int(min(price + 0.005, 0.98) * 100) / 100  # 0.01 price grid
         code, _ = order(state, sym, "prediction", "buy", type="limit",
                         qty=str(qty), limit_price=str(limit), position_effect="open")
-        if code in (200, 201):
-            state.setdefault("bought", []).append(sym)
-            save_state(state)
+        state.setdefault("bought", []).append(sym)  # never retry same symbol
+        save_state(state)
         return  # at most one new position per run
 
 if __name__ == "__main__":
