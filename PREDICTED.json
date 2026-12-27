@@ -1,0 +1,28 @@
+{
+  "handle": "calm-prediction-turtle",
+  "order": {
+    "client_order_id": "mf1:jdhvuajug5l2cgnn64alfm22ubl357dhhhsb7xak",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "gtc",
+    "qty": "0.0001",
+    "limit_price": "1",
+    "extended_hours": false
+  },
+  "receipt": {
+    "agent_id": "agt_ajmxi4trhmaneky3oc6zurxgpy",
+    "body_hash": "ab7f1d962faf8706bd408f5c42cf39a4d3ca2dc0742244cdeda90ed0911cfedf",
+    "client_order_id": "mf1:jdhvuajug5l2cgnn64alfm22ubl357dhhhsb7xak",
+    "commitment": "71978a024f8bf3efb3c60b56c513eeb440a7e65a4915a03ae9d317a2e17c200b",
+    "event_seq": 1617260,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_iu3pjfjvwtzapg2bbx2thwo47a",
+    "seq": 1,
+    "server_time": "2026-12-27T03:27:52.445634Z",
+    "signature": "hgM6usf0iyteZQ2KX63hudYjemErCpTDfBk9GUWuk7FMEx5tXCDi6072iKwq57knjgQjbj19YXCdnXjW24ZRCQ==",
+    "version": 1
+  }
+}
